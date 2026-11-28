@@ -174,8 +174,8 @@ const buildConfig = ({ NODE_ENV }) => {
                     experimental: isDev ? {} : {
                       plugins: [
                         ['swc-plugin-evaluate-polyfills', { browser: true }],
-                        ['swc-plugin-minify-catch-param', {}]
-                      ]
+                        ['swc-plugin-minify-catch-param', {}],
+                      ],
                     },
                   },
                 },
